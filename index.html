@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>VANTYX STUDIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">VANTYX STUDIO</h1>
+
+        <button class="main-btn" onclick="afficherSalons()">Accéder</button>
+
+        <div id="salons" class="salons hidden">
+            <button class="salon-btn" onclick="ouvrirGroupe()">🏆 Groupe Roblox</button>
+            <button class="salon-btn" onclick="ouvrirJeux()">🎮 Jeux Roblox</button>
+            <button class="salon-btn" onclick="ouvrirMaj()">🛠 Mises à jour</button>
+            <button class="salon-btn" onclick="ouvrirEvenements()">📅 Événements</button>
+        </div>
+
+        <button class="discord-btn" onclick="ouvrirDiscord()">💬 Rejoindre le Discord</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
